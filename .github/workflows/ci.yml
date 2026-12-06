@@ -17,8 +17,9 @@ jobs:
       - run: python3 -m unittest discover -s scripts -p 'test_*.py'
   ci:
     needs: prepare
-    uses: legra-ai/github-actions/.github/workflows/cargo-maintenance.yml@f1371cf15c80d0ca3c4775523c4907000fce3765
+    uses: legra-ai/github-actions/.github/workflows/cargo-maintenance.yml@3aed29f99e7a6a15dc066ab07ee293b64c65237e
     with:
+      release-bump: patch
       breaking-change-bump: minor
       crate-name: rhusky
       kind: library
