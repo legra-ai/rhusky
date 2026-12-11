@@ -4,9 +4,9 @@ version = 4
 
 [[package]]
 name = "async-fs-io"
-version = "0.2.17"
+version = "0.2.18"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "15d29af3dc143fdd04ceea5169f03f25e6fbd49758001453cdf466ca8a0442dc"
+checksum = "569fa256f124f85dc1cac88a42b1793cb1b3e427f5ab7917ef3228c7c0721e00"
 dependencies = [
  "fs2",
  "tempfile",
