@@ -230,7 +230,7 @@ dependencies = [
 
 [[package]]
 name = "rhusky"
-version = "2.0.15"
+version = "2.0.16"
 dependencies = [
  "async-fs-io",
  "serial_test",
